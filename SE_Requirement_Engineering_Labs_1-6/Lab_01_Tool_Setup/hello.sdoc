@@ -1,0 +1,11 @@
+[DOCUMENT]
+TITLE: Hello UniRide
+
+[SECTION]
+TITLE: First requirements
+
+[REQUIREMENT]
+UID: REQ-001
+STATEMENT: The system shall let a student request a seat.
+
+[/SECTION]
