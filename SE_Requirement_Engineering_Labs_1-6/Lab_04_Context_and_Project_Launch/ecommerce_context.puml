@@ -1,0 +1,22 @@
+@startuml
+left to right direction
+rectangle "E-commerce Management System" as S
+actor Customer
+actor "Store administrator" as A
+actor "Stock handler" as W
+actor "Delivery courier" as D
+rectangle "Payment service provider" as PSP
+actor "Store owner" as O
+Customer --> S : product search, cart and order
+S --> Customer : product information, order status
+A --> S : product and order updates
+S --> A : pending orders, stock alerts
+W --> S : stock counts, fulfilment status
+S --> W : pick lists
+S --> PSP : payment request
+PSP --> S : payment result
+S --> D : delivery assignment
+D --> S : delivery status
+O --> S : pricing and business rules
+S --> O : sales and stock reports
+@enduml
