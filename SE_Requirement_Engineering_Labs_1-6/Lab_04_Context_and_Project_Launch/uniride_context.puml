@@ -1,0 +1,22 @@
+@startuml
+left to right direction
+rectangle "UniRide" as S
+actor Student
+actor "Transport office" as T
+actor "Accounts staff" as A
+actor Driver
+actor Parent
+actor "Gate security" as G
+Student --> S : seat request, cancellation
+S --> Student : allocation, fee status, bus updates
+T --> S : routes, buses, seat decisions
+S --> T : demand and allocation reports
+A --> S : fee confirmation
+S --> A : fee-status queries
+Driver --> S : trip start/end, delay
+S --> Driver : passenger list, trip details
+Parent --> S : boarding enquiry
+S --> Parent : permitted boarding status
+G --> S : passenger verification
+S --> G : authorised passenger list
+@enduml
