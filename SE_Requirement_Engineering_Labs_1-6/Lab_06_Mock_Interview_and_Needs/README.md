@@ -1,7 +1,7 @@
 # Lab 6 — Mock interview and needs
 
 ## Practice record — SIMULATED, NOT A REAL INTERVIEW
-Role-play persona: UniRide transport in-charge. This fictional practice material is not evidence of a real interview or consent.
+Role-play persona: UniRide transport in-charge. This fictional practice material is not evidence of a real interview, actual class role-play or consent.
 
 Simulated practice notes:
 - Seat information is held in a paper register.
@@ -11,7 +11,9 @@ Simulated practice notes:
 - Parents ask about boarding and delays.
 - Accounts needs fee confirmation before final seat confirmation.
 
-## Fifteen draft practice needs (all simulated; validate with real stakeholders)
+## Fifteen draft practice needs
+The 15 needs are stored as StrictDoc REQUIREMENT nodes in `practice_needs.sdoc`. Each has `STATUS: Draft` and a `SOURCE` field. All sources are explicitly labelled simulated persona sources and must be replaced/validated with real evidence when collected.
+
 | ID | Need statement | Practice source | Conflict |
 |---|---|---|---|
 | NEED-01 | I need to know which seats are allocated on each route. | Simulated transport persona | — |
@@ -44,12 +46,4 @@ Raw notes in order: [TO COMPLETE]
 Verbatim needs (only with permission): [TO COMPLETE]
 Follow-ups: [TO COMPLETE]
 
-## StrictDoc-style example
-```text
-[REQUIREMENT]
-UID: NEED-001
-STATUS: Draft
-SOURCE: INT-01
-STATEMENT: I need to know which seats are already allocated on each route.
-```
-Check exact STATUS/SOURCE tags against the instructor's grammar. Never present simulated needs as real evidence.
+Never present simulated needs as real evidence. Do not commit names, recordings or raw personal data.
