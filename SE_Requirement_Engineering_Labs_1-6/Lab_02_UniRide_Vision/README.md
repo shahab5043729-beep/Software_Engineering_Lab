@@ -1,25 +1,28 @@
 # Lab 2 — UniRide vision and scope
 
 ## Problem statement
-Students and staff travel to campus on approximately 25 university buses. Seats are recorded in paper registers and transport fees are paid at an accounts counter. Staff spend about three days registering seats at the start of a semester. Passengers cannot reliably tell whether a route is full or where a bus is, while some routes are overcrowded and others have spare seats. Parents also have difficulty confirming whether a student has boarded. Fee disputes take time from transport and accounts staff, and the university lacks dependable route-demand information for planning.
+Students and staff reach campus on about 25 university buses. Seats are registered on paper, fees are paid at the accounts counter, and nobody can tell where a bus is or whether it is full. Passengers wait at stops without information, some routes run overcrowded while others run nearly empty, and each month fee disputes consume the time of the transport in-charge and accounts staff. Parents cannot tell whether a child has boarded. The university has no reliable data on demand per route, so it cannot plan its fleet.
 
 ## Vision
-For students, staff, drivers, transport-office employees and parents who need dependable university transport, UniRide is a campus transport management system that coordinates seat requests, fee status, trip information and passenger communication. Unlike paper registers and separate counter-based records, UniRide provides a shared and consistent view of transport operations and route demand.
+For students, staff and parents who need dependable daily transport, UniRide is a campus transport management system that lets users book a seat, see fee status and follow bus status in one place. Unlike paper registers and counter payments, UniRide gives the transport office live seat availability and demand data for every route.
 
 ## Objectives
-| Objective | Measure and target |
-|---|---|
-| Reduce registration effort | From about 3 working days to under 1 working day within one term |
-| Reduce fee disputes | Reduce monthly disputes by at least 50% within two terms |
-| Improve passenger information | Status available for at least 90% of scheduled trips within one term |
+| Objective | Measure | Target |
+|---|---|---|
+| Faster seat registration | Staff hours spent registering seats at semester start | From about three working days to under one hour within one term |
+| Fewer fee disputes | Disputes handled by accounts per month | At least 70% fewer within two terms |
+| Less overcrowding | Share of trips with more passengers than seats | Under 5% of trips within one term |
 
 ## In scope
-1. Student seat request and cancellation.
-2. Seat allocation by authorised transport staff.
-3. Fee-status recording and display.
-4. Driver trip start/end reporting.
-5. Passenger list for gate/security staff.
-6. Bus status and delay notifications.
+1. Seat booking and cancellation.
+2. Fee payment status per student.
+3. Trip start and end reporting by drivers.
+4. Passenger list per bus for gate security.
+5. Bus location and delay notices.
+6. Route and allotment management.
 
 ## Out of scope
-Vehicle maintenance, driver payroll, automatic route optimisation, and building/operating a bank payment gateway.
+1. Route planning and optimisation.
+2. Vehicle maintenance management.
+3. Driver payroll.
+4. Building a payment gateway.
