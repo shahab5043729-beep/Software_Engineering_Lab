@@ -1,0 +1,97 @@
+[DOCUMENT]
+TITLE: UniRide Simulated Practice Needs
+
+[SECTION]
+TITLE: Practice needs - simulated only
+
+[REQUIREMENT]
+UID: NEED-01
+STATUS: Draft
+SOURCE: SIMULATED-TRANSPORT-PERSONA
+STATEMENT: I need to know which seats are allocated on each route.
+
+[REQUIREMENT]
+UID: NEED-02
+STATUS: Draft
+SOURCE: SIMULATED-TRANSPORT-PERSONA
+STATEMENT: I need to control authorised seat allocation.
+
+[REQUIREMENT]
+UID: NEED-03
+STATUS: Draft
+SOURCE: SIMULATED-STUDENT-PERSONA
+STATEMENT: I need to choose an available bus and seat for my schedule.
+
+[REQUIREMENT]
+UID: NEED-04
+STATUS: Draft
+SOURCE: SIMULATED-ACCOUNTS-PERSONA
+STATEMENT: I need to know whether my fee is recorded as paid.
+
+[REQUIREMENT]
+UID: NEED-05
+STATUS: Draft
+SOURCE: SIMULATED-ACCOUNTS-PERSONA
+STATEMENT: I need a seat to remain unconfirmed until fee eligibility is checked.
+
+[REQUIREMENT]
+UID: NEED-06
+STATUS: Draft
+SOURCE: SIMULATED-STUDENT-PERSONA
+STATEMENT: I need to know whether my bus is delayed before leaving.
+
+[REQUIREMENT]
+UID: NEED-07
+STATUS: Draft
+SOURCE: SIMULATED-PRIVACY-PERSONA
+STATEMENT: I need updates to avoid exposing unnecessary trip information.
+
+[REQUIREMENT]
+UID: NEED-08
+STATUS: Draft
+SOURCE: SIMULATED-DRIVER-PERSONA
+STATEMENT: I need an accurate passenger list for my trip.
+
+[REQUIREMENT]
+UID: NEED-09
+STATUS: Draft
+SOURCE: SIMULATED-DRIVER-PERSONA
+STATEMENT: I need to report when a trip starts and ends.
+
+[REQUIREMENT]
+UID: NEED-10
+STATUS: Draft
+SOURCE: SIMULATED-PARENT-PERSONA
+STATEMENT: I need to confirm whether my child boarded the assigned bus.
+
+[REQUIREMENT]
+UID: NEED-11
+STATUS: Draft
+SOURCE: SIMULATED-SECURITY-PERSONA
+STATEMENT: I need passenger information for authorised gate checks.
+
+[REQUIREMENT]
+UID: NEED-12
+STATUS: Draft
+SOURCE: SIMULATED-MANAGEMENT-PERSONA
+STATEMENT: I need route-demand information for transport planning.
+
+[REQUIREMENT]
+UID: NEED-13
+STATUS: Draft
+SOURCE: SIMULATED-DRIVER-PERSONA
+STATEMENT: I need the process to remain usable with weak mobile connectivity.
+
+[REQUIREMENT]
+UID: NEED-14
+STATUS: Draft
+SOURCE: SIMULATED-TRANSPORT-OFFICE-PERSONA
+STATEMENT: I need to correct an allocation when an authorised change is required.
+
+[REQUIREMENT]
+UID: NEED-15
+STATUS: Draft
+SOURCE: SIMULATED-STUDENT-PERSONA
+STATEMENT: I need to know why my seat request was not accepted.
+
+[/SECTION]
