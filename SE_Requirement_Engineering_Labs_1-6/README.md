@@ -1,30 +1,26 @@
 # Software Requirement Engineering Labs 1–6
-**Prepared draft for review — Fall 2026**
+**Repository submission snapshot — Fall 2026**
 
-This pack follows the uploaded Week 2, Week 3 and Week 4 lab lecture PDFs.
+This repository contains the available draft work for Labs 1–6, organised from the Week 2, Week 3 and Week 4 course lecture material. It is intentionally submitted as an **incomplete draft where real-world evidence or local export artifacts are still pending**.
 
-## Important evidence note
-- UniRide work is the course case-study exercise.
-- E-commerce Management System is used as the proposed semester project.
-- Any interview/persona content labelled **SIMULATED PRACTICE** is an example for learning, not a real interview.
-- Do not claim that a real interview, consent, questionnaire pilot, survey or stakeholder approval happened until it actually happens.
-- Replace all [TO COMPLETE] fields with genuine evidence. Never commit names, phone numbers, recordings or raw personal data.
+## Submission and evidence status
+- **Lab 1:** Python/StrictDoc/Git setup work and Hello World source files are included. Local installation and export were previously checked; final PlantUML SVG evidence still needs local verification/commit.
+- **Lab 2:** UniRide problem statement, vision, measurable objectives and scope are included.
+- **Lab 3:** UniRide stakeholder register and power-interest grid are included, plus a draft E-commerce stakeholder register. StrictDoc source for the UniRide register is included.
+- **Lab 4:** UniRide and E-commerce context diagram source files and project scope/proposal draft are included. Rendered SVGs and real stakeholder agreement/approval evidence remain pending.
+- **Lab 5:** 12-question interview guide, eight-item questionnaire and consent script are included. The pilot log is pending an actual pilot.
+- **Lab 6:** 15 practice needs, conflict flags and StrictDoc practice-needs source are included. These are explicitly simulated practice examples, not real interview evidence.
 
-## Folder guide
-- Lab_01_Tool_Setup: readiness checklist and Hello World files.
-- Lab_02_UniRide_Vision: UniRide problem, vision, objectives and scope.
-- Lab_03_Stakeholders: UniRide graded register/grid and E-commerce project register.
-- Lab_04_Context_and_Project_Launch: UniRide context diagram/scope and E-commerce proposal/context.
-- Lab_05_Interview_and_Questionnaire: 12-question guide, questionnaire, consent and pilot log.
-- Lab_06_Mock_Interview_and_Needs: clearly simulated practice record, 15 draft practice needs, conflict register, and real-interview blank record.
+## Important honesty note
+The E-commerce Management System is the proposed own semester project. The project proposal still needs genuine confirmation that two reachable stakeholders (including one outside the class) agree to participate. No real interview, consent, pilot, survey, stakeholder approval or questionnaire responses are claimed here. Replace every `[TO COMPLETE]` field only with genuine evidence. Use roles or pseudonyms; do not commit names, phone numbers, recordings or raw personal data.
 
 ## Local checks
-Run commands from the repository root with the course virtual environment activated:
+Run from the repository root, with the course virtual environment active and the instructor's required grammar/configuration available:
 ```bat
 strictdoc export .
-java -jar plantuml.jar -tsvg Lab_04_Context_and_Project_Launch\\uniride_context.puml
-java -jar plantuml.jar -tsvg Lab_04_Context_and_Project_Launch\\ecommerce_context.puml
+java -jar plantuml.jar -tsvg SE_Requirement_Engineering_Labs_1-6\Lab_04_Context_and_Project_Launch\uniride_context.puml
+java -jar plantuml.jar -tsvg SE_Requirement_Engineering_Labs_1-6\Lab_04_Context_and_Project_Launch\ecommerce_context.puml
 git status
 git log --oneline
 ```
-The course StrictDoc grammar may require the instructor's grammar/configuration files. If a tag is rejected, retain the content and align the tag name to the exact course grammar rather than silently dropping the information.
+The course grammar may require exact field names for custom nodes such as `STAKEHOLDER`, `STATUS` and `SOURCE`. If StrictDoc reports a grammar error, align those fields with the instructor-provided grammar; do not remove the underlying evidence or relabel simulated content as real.
