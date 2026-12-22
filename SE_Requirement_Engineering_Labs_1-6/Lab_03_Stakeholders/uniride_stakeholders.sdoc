@@ -1,0 +1,115 @@
+[DOCUMENT]
+TITLE: UniRide Stakeholder Register
+
+[SECTION]
+TITLE: Classified stakeholder register
+
+[STAKEHOLDER]
+UID: STK-01
+TITLE: Student commuters
+CATEGORY: User
+INTEREST: High
+INFLUENCE: High
+CONCERNS: Fair access to a seat on my route
+STRATEGY: Manage closely
+
+[STAKEHOLDER]
+UID: STK-02
+TITLE: Staff commuters
+CATEGORY: User
+INTEREST: High
+INFLUENCE: Medium
+CONCERNS: Transport fits my work schedule
+STRATEGY: Keep informed
+
+[STAKEHOLDER]
+UID: STK-03
+TITLE: Transport in-charge
+CATEGORY: Operator
+INTEREST: High
+INFLUENCE: High
+CONCERNS: Control allocation and reduce complaints
+STRATEGY: Manage closely
+
+[STAKEHOLDER]
+UID: STK-04
+TITLE: Accounts officer
+CATEGORY: Operator
+INTEREST: High
+INFLUENCE: High
+CONCERNS: Fee records match payments
+STRATEGY: Manage closely
+
+[STAKEHOLDER]
+UID: STK-05
+TITLE: Bus drivers
+CATEGORY: User
+INTEREST: Medium
+INFLUENCE: Medium
+CONCERNS: Accurate passenger information
+STRATEGY: Keep informed
+
+[STAKEHOLDER]
+UID: STK-06
+TITLE: Parents and guardians
+CATEGORY: Affected
+INTEREST: High
+INFLUENCE: Low
+CONCERNS: Confidence that a child has boarded
+STRATEGY: Keep informed
+
+[STAKEHOLDER]
+UID: STK-07
+TITLE: Gate security
+CATEGORY: Operator
+INTEREST: Medium
+INFLUENCE: Medium
+CONCERNS: Reliable passenger list
+STRATEGY: Keep informed
+
+[STAKEHOLDER]
+UID: STK-08
+TITLE: University IT department
+CATEGORY: Supplier
+INTEREST: Medium
+INFLUENCE: High
+CONCERNS: Supportable system and infrastructure fit
+STRATEGY: Manage closely
+
+[STAKEHOLDER]
+UID: STK-09
+TITLE: Vice-chancellor office
+CATEGORY: Sponsor
+INTEREST: Low
+INFLUENCE: High
+CONCERNS: Accountable spending and service outcomes
+STRATEGY: Keep satisfied
+
+[STAKEHOLDER]
+UID: STK-10
+TITLE: Bus maintenance provider
+CATEGORY: Supplier
+INTEREST: Low
+INFLUENCE: Low
+CONCERNS: Predictable maintenance requests
+STRATEGY: Monitor
+
+[STAKEHOLDER]
+UID: STK-11
+TITLE: Students with mobility needs
+CATEGORY: User
+INTEREST: High
+INFLUENCE: Low
+CONCERNS: Accessible transport arrangements
+STRATEGY: Keep informed
+
+[STAKEHOLDER]
+UID: STK-12
+TITLE: Traffic and regulatory authority
+CATEGORY: Regulator
+INTEREST: Low
+INFLUENCE: High
+CONCERNS: Compliance with road-safety rules
+STRATEGY: Keep satisfied
+
+[/SECTION]
